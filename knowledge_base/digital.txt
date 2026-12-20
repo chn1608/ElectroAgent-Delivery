@@ -1,0 +1,19 @@
+# id|source_id|topic|title|tags|locator|formula|snippet
+D-B1|HEP-D1|数字教材目录|阎石、王红 数字电子技术基础第六版|阎石 王红 教材 目录 数电 逻辑 组合 时序|高等教育出版社图书书目和目录||按出版社目录复习逻辑基础、门电路、组合与时序、脉冲、存储器和转换器。授课或实验使用时核对所持具体版次。
+D-B2|HEP-D2|数字教材目录|康华光、张林 电子技术基础数字部分第七版|康华光 张林 数电 教材 目录 fpga verilog|高等教育出版社目录第 1–11 章||按数字逻辑、逻辑门与 HDL、组合及触发器、时序、半导体存储、可编程器件、脉冲、转换器与系统设计的目录查询。
+D-01|AAC-D|数制与编码|二进制、补码、BCD 与格雷码|编码 数制 补码 二进制 bcd 格雷码|Numeration Systems；Binary Arithmetic||N 位二补码范围为 −2^(N−1) 到 2^(N−1)−1。BCD 用单独四位表示每个十进制数位；反射格雷码相邻计数仅一位变换，可按 G=B XOR (B>>1) 转换。
+D-02|MIT-D|逻辑代数|布尔化简、德摩根和卡诺图|德摩根 卡诺图 逻辑代数 布尔 最小项|Combinational logic；Boolean algebra||取反的与等于各项取反后取或，反之亦然。卡诺图按格雷顺序相邻，将覆盖的 1 按 2 的幂分组，允许边界环绕和重叠；无关项按实现目标使用。
+D-03|AAC-D|门电路|NAND、NOR 与逻辑电平|nand nor 与非 门电路 扇出 噪声容限|Logic Gates||NAND、NOR 分别可作为完全集。实际互联核对 VOH/VOL 对 VIH/VIL 的裕量、输出来流与灌流，以及电容负载引起的传播延迟。
+D-04|MIT-D|组合逻辑|从真值表到组合逻辑与冒险|组合逻辑 真值表 竞争 冒险 毛刺|Combinational logic；Timing||组合逻辑稳定输出由当前输入决定。传播时延不同会产生暂态毛刺；用时序约束、逻辑冗余或寄存输出等方式处理，取决于接口能否容忍瞬态。
+D-05|AAC-D|编码器与译码器|优先编码器与地址译码器|优先编码器 译码器 七段 有效低 enable|Combinational Logic Functions||优先编码器遇多路有效时按优先级输出码，一般需要有效标志以区分全无输入。译码器把码转换为选通；要先判使能端和输出极性。
+D-06|AAC-D|数据选择器|多路选择器的真值表与实现|mux 多路选择 数据选择器 选择端|Combinational Logic Functions · Multiplexers|Y=¬S·D0+S·D1（2选1）|选择端指定通过的输入。实现组合逻辑时可用变量作为选择端，再填入每个输入对应的常量或剩余变量。
+D-07|AAC-D|加法器|一位全加器与进位|全加器 半加器 加法器 进位 异或|Digital Addition · Full Adder|S=A⊕B⊕Cin，Cout=AB+(A⊕B)Cin|全加器处理两个操作数和低位进位。级联可形成逐级进位加法器，大位宽时注意临界路径。
+D-08|MIT-D|触发器与锁存器|D 触发器、锁存与建立保持|d触发器 锁存器 setup hold 亚稳态 建立 保持|Sequential Logic；Timing||D 触发器在有效边沿采样，锁存器在使能电平期间透明。违反建立或保持时间会提高亚稳态风险，跨时钟域单比特可使用同步链。
+D-09|MIT-D|时序逻辑与状态机|同步状态机、Moore 与 Mealy|有限状态机 时序逻辑 moore mealy 状态转移|Finite State Machines||先列状态与转移条件，再完成状态寄存器与组合逻辑。Moore 输出由当前状态决定，Mealy 还依赖当前输入；接口需要门控时需分析毛刺和时序。
+D-10|AAC-D|计数器|同步计数器、脉动计数与模 N|计数器 同步 异步 模10 脉动 计数|Sequential Circuits · Counters||同步计数器共用时钟，脉动计数器的后级由前级输出触发并有传播时差。模 N 要明确未用状态、复位路径和译码是否允许瞬态。
+D-11|AAC-D|寄存器|移位寄存器与串并转换|移位寄存器 串并 并串 sipo piso|Shift Registers||串入并出用于按时钟采集串行位流，并入串出先并行装载。移位方向、位序与复位初值应写到接口约定。
+D-12|AAC-D|存储器|SRAM、DRAM、ROM 与字宽扩展|存储器 sram dram rom 地址线 字宽 刷新|Digital Memory||k 根地址线通常能选择 2^k 个字。SRAM 保持无需周期刷新，DRAM 需要刷新；扩展字宽并联地址和控制，扩展字数利用片选译码。
+D-13|AAC-D|脉冲产生与整形|施密特触发器、单稳态与去抖|施密特 迟滞 单稳态 脉冲 整形 去抖|Multivibrators||施密特触发器的上下阈值不同，迟滞防止阈值附近重复翻转。单稳态受触发后输出指定宽度脉冲，机械按键可结合 RC、施密特或数字去抖处理。
+D-14|AAC-D|A/D 转换|理想 ADC 量化及采样|adc a/d 模数 量化 逐次逼近 sar 奈奎斯特|Analog-Digital Conversion · ADC||理想单极性 N 位 ADC 量化步长常写 V_FS/2^N。估算采样率时应留抗混叠滤波过渡带；参考、电源、源阻和输入范围都影响实际测量。
+D-15|AAC-D|D/A 转换|R-2R 梯形网络与 DAC|dac d/a 数模 r-2r 梯形 电阻|Analog-Digital Conversion · D/A||理想单极性直二进制实现的一步约为 Vref/2^N，最大码通常比 Vref 少 1 LSB。实际输出还要看缓冲、负载、建立时间与毛刺。
+D-16|MIT-D|数字系统设计|时钟域、时序预算与仿真验证|数字系统 cdc 时序约束 testbench 时钟域 fsm|Design Tradeoffs；Sequential logic；Finite State Machines||先写模块接口、时序与状态约定，建立正常与边界输入仿真，再核对时钟域与复位。单比特电平可用同步器，多比特接口应明确握手或异步 FIFO。

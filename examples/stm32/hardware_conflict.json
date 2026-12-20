@@ -1,0 +1,1 @@
+{"mcu_logic_v":3.3,"adc_vref_v":3.3,"pins":{"PA9":{"signal":"USART1_TX","peer":"HEADER_TX","logic_v":5},"PA0":{"signal":"ADC1_IN0","max_v":5},"PB6":{"signal":"I2C1_SCL"}}}

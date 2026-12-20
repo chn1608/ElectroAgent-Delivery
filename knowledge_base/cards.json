@@ -1,0 +1,66 @@
+[
+  [
+    "KB-01",
+    "STM32F103C8",
+    "STM32F103C8 MCU USART UART GPIO ADC PA9 PA10 芯片 数据手册",
+    "72 MHz Cortex-M3；C8 型号为 64 KB Flash；工作供电 2.0–3.6 V。LQFP48 复用表列出 PA9/PA10 的 USART1_TX/RX 默认功能。设计须同时核对封装、重映射与 I/O 电气表。",
+    "https://www.st.com/resource/en/datasheet/stm32f103c8.pdf",
+    "DS5319 Rev 20，第 10 页；引脚定义及电气特性章节"
+  ],
+  [
+    "KB-02",
+    "LM358",
+    "LM358 运放 运算放大器 放大 饱和 GBW TI 单电源 差异",
+    "经典 LM358 双通道，典型增益带宽积 0.7 MHz（TI 产品规格）。共模输入可到负电源附近，靠近正电源时须核对共模及输出摆幅限制。",
+    "https://www.ti.com/product/LM358",
+    "TI LM358 产品参数及数据手册"
+  ],
+  [
+    "KB-03",
+    "LM358B",
+    "LM358B 运放 运算放大器 放大 饱和 GBW TI 单电源 差异",
+    "LM358B 双通道，3–36 V 总供电，典型 GBW 1.2 MHz，典型压摆率 0.5 V/µs。改变型号前还需核对封装、负载和稳定性。",
+    "https://www.ti.com/lit/ds/symlink/lm358b.pdf",
+    "TI LM358B 数据手册 Electrical Characteristics"
+  ],
+  [
+    "KB-04",
+    "1N4148",
+    "1N4148 二极管 整流 开关 反向电压",
+    "小信号高速开关二极管。手册给出 100 V 重复峰值反向电压和 4 ns 最大反向恢复时间（指定测试条件）。依据电流、功耗和浪涌条件区别于电源整流器。",
+    "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf",
+    "Nexperia 1N4148/1N4448，Limiting values 与 Characteristics"
+  ],
+  [
+    "KB-05",
+    "RC 低通与高通",
+    "RC 低通 高通 截止 带宽 相位 滤波 理论 电容",
+    "一阶无缓冲 RC 网络在理想信号源和高阻测量条件下，截止频率 f_c=1/(2πRC)。串联 R、并联 C 取 C 两端是低通。串联 C、并联 R 取 R 两端是高通。",
+    "https://www.falstad.com/circuit/",
+    "一阶电路模型与 CircuitJS 互动仿真"
+  ],
+  [
+    "KB-06",
+    "I²C 上拉",
+    "I2C I²C SDA SCL 上拉 开漏 SPI 接口",
+    "常规 I²C 使用开漏或集电极开路输出，SDA 和 SCL 经上拉到逻辑电源。上拉值受总线电容、上升时间和设备灌电流约束。",
+    "https://www.nxp.com/docs/en/user-guide/UM10204.pdf",
+    "UM10204 I²C-bus specification and user manual，§3 与 §7"
+  ],
+  [
+    "KB-07",
+    "输入过驱与输出饱和",
+    "输出饱和 削顶 限幅 失真 共模 压摆率 运放",
+    "先比较理论闭环输出峰值、供电轨与数据手册的指定负载摆幅。随后检查输入共模、电源压降、带宽和压摆率。示波器应同时采样输入与输出。",
+    "https://www.ti.com/lit/ds/symlink/lm358b.pdf",
+    "典型特性与应用说明"
+  ],
+  [
+    "KB-08",
+    "RC 充电与时间常数",
+    "RC 充放电 阶跃 时间常数 电容 初始",
+    "初始零电压且输入施加恒定阶跃时，Vc(t)=Vin(1−exp(−t/RC))。一个时间常数时到达最终值约 63.2%。",
+    "https://www.falstad.com/circuit/",
+    "RC 数值实验；推导由 KCL 与电容 i=C·dv/dt"
+  ]
+]

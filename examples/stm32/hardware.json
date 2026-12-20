@@ -1,0 +1,12 @@
+{
+  "mcu_logic_v": 3.3,
+  "adc_vref_v": 3.3,
+  "pins": {
+    "PA9":{"signal":"USART1_TX","peer":"HEADER_RX","logic_v":3.3},
+    "PA10":{"signal":"USART1_RX","peer":"HEADER_TX","logic_v":3.3},
+    "PA0":{"signal":"ADC1_IN0","max_v":2.8},
+    "PB6":{"signal":"I2C1_SCL","pullup_ohm":4700},
+    "PB7":{"signal":"I2C1_SDA","pullup_ohm":4700},
+    "PC13":{"signal":"GPIO_Output"}
+  }
+}

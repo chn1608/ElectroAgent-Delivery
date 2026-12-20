@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="project_projx.xsd">
+  <SchemaVersion>2.1</SchemaVersion><Header>### uVision Project, (C) Keil Software</Header>
+  <Targets><Target><TargetName>ElectroLab</TargetName><ToolsetNumber>0x4</ToolsetNumber><ToolsetName>ARM-ADS</ToolsetName>
+  <pCCUsed>5060750::V5.06 update 7 (build 960)::ARMCC</pCCUsed><uAC6>1</uAC6>
+  <TargetOption><TargetCommonOption><Device>STM32F103C8</Device><Vendor>STMicroelectronics</Vendor>
+  <Cpu>IRAM(0x20000000,0x5000) IROM(0x08000000,0x10000) CPUTYPE("Cortex-M3") CLOCK(8000000)</Cpu>
+  <OutputDirectory>.\Objects\</OutputDirectory><OutputName>ElectroLab</OutputName><CreateExecutable>1</CreateExecutable>
+  <CreateHexFile>1</CreateHexFile><ListingPath>.\Listings\</ListingPath></TargetCommonOption>
+  <TargetArmAds><ArmAdsMisc><AdsCpuType>"Cortex-M3"</AdsCpuType><RvctClst>0</RvctClst></ArmAdsMisc>
+  <Cads><interw>1</interw><Optim>2</Optim><VariousControls><MiscControls></MiscControls><Define></Define><Undefine></Undefine><IncludePath></IncludePath></VariousControls></Cads>
+  <Aads><interw>1</interw><VariousControls /></Aads>
+  <LDads><umfTarg>0</umfTarg><ScatterFile>.\memory.sct</ScatterFile><Misc>--entry=Reset_Handler --no_scanlib</Misc></LDads>
+  </TargetArmAds></TargetOption>
+  <Groups><Group><GroupName>Application</GroupName><Files>
+  <File><FileName>main.c</FileName><FileType>1</FileType><FilePath>.\main.c</FilePath></File>
+  </Files></Group><Group><GroupName>Startup</GroupName><Files>
+  <File><FileName>startup.s</FileName><FileType>2</FileType><FilePath>.\startup.s</FilePath></File>
+  </Files></Group></Groups>
+  </Target></Targets>
+</Project>
