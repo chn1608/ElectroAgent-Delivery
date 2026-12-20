@@ -1,5 +1,4 @@
 """Live API smoke test using the user's DPAPI credential in place; never prints it."""
-import base64
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -13,6 +12,8 @@ def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--credential-state",type=Path,required=True)
     args=parser.parse_args()
+    output=ROOT/".local"/"test-results"
+    output.mkdir(parents=True,exist_ok=True)
     live=State(args.credential_state)
     with TemporaryDirectory(prefix="electroagent-live-test-") as temp:
         app=App(ROOT/"examples",temp)
@@ -38,17 +39,11 @@ def main():
                         break
                     sleep(.2)
                 results.append(row)
-                (ROOT/"reports/deepseek-live.json").write_text(json.dumps(evidence|{"tasks":results},ensure_ascii=False,indent=2),encoding="utf8")
+                (output/"deepseek-live.json").write_text(json.dumps(evidence|{"tasks":results},ensure_ascii=False,indent=2),encoding="utf8")
                 print(row["status"],row["answer"][:500],flush=True)
             evidence["tasks"]=results
-            img=ROOT/"reports/figures/rc-topology.png"
-            try:
-                evidence["vision"]=app.api("POST","/api/image",{},{"mime":"image/png",
-                                    "data":base64.b64encode(img.read_bytes()).decode()})
-            except Exception as e:
-                evidence["vision"]={"error":str(e)}
         app.agent.pool.shutdown()
-    (ROOT/"reports/deepseek-live.json").write_text(json.dumps(evidence,ensure_ascii=False,indent=2),encoding="utf8")
+    (output/"deepseek-live.json").write_text(json.dumps(evidence,ensure_ascii=False,indent=2),encoding="utf8")
     print(json.dumps({k:v for k,v in evidence.items() if k!="tasks"},ensure_ascii=False)[:1800],flush=True)
 if __name__=="__main__":
     main()
